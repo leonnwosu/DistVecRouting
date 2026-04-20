@@ -42,3 +42,6 @@ replay_pid*
 *.temp
 *.bak
 *.orig
+
+
+*.pdf
